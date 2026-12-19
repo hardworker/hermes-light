@@ -1,8 +1,8 @@
 {
   "repository": "https://github.com/NousResearch/hermes-agent.git",
-  "tag": "v0.23.1",
-  "commit": "3b421578588243f920886e6fe79a6faa87ea026e",
-  "version": "0.23.1",
+  "tag": "v1.0.7",
+  "commit": "364f6582025d4c9c85690e1030924699f175b02d",
+  "version": "1.0.7",
   "revision": 1,
   "target": "darwin-arm64",
   "distribution_repository": "hardworker/hermes-light"
